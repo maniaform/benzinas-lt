@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-30 09:40",
-  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,559 Eur/l, kurią siūlo Baltic Petroleum. Kitos pigiausios alternatyvos yra Neste (1,574 Eur/l) bei Alauša, Degta ir Velseka (1,579 Eur/l).",
-  "summary_diesel": "Dyzelino kainos svyruoja nuo 2,019 iki 2,30 Eur/l, o mažiausią kainą (2,019 Eur/l) siūlo Bonsa. Bendra situacija rodo, kad didžioji dalis degalinų dyzeliną parduoda 2,02–2,10 Eur/l ribose.",
+  "last_updated": "2026-11-30 13:36",
+  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu siekia 1,559 Eur/l ir yra fiksuojama „Baltic Petroleum“ stotyse. Kitos pigiausios kainos, neviršijančios 1,58 Eur/l, pasitaiko „Neste“, „Alauša“, „Degta“ bei „Velseka“ tinkluose.",
+  "summary_diesel": "Pigiausias dyzelinas kainuoja 2,019 Eur/l „Bonsa“ stotyse, o bendra rinkos kaina svyruoja apie 2,02–2,06 Eur/l. Daugelis didžiųjų tinklų, tokių kaip „Neste“ ir „Baltic Petroleum“, siūlo kainas, artimas šiam minimumui.",
   "networks": [
     {
       "id": "viada",
@@ -5026,11 +5026,11 @@
       "name": "Autograndas",
       "best_a95": 1.632,
       "best_a98": null,
-      "best_diesel": 2.132,
+      "best_diesel": 2.098,
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-11-30 10:00:00",
+      "price_time": "2026-11-30 13:35:58",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -5039,9 +5039,9 @@
           "address": "Visaginas, Taikos pr. 47, 31217",
           "a95": 1.632,
           "a98": null,
-          "diesel": 2.132,
+          "diesel": 2.098,
           "lpg": null,
-          "time": "2026-11-30 10:00:00",
+          "time": "2026-11-30 13:35:58",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -7565,24 +7565,24 @@
     {
       "id": "littaura",
       "name": "Littaura",
-      "best_a95": 1.67,
+      "best_a95": 1.6,
       "best_a98": null,
-      "best_diesel": 2.12,
+      "best_diesel": 2.1,
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-11-27 10:00:00",
+      "price_time": "2026-11-30 10:00:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
         {
           "city": "Tauragė",
           "address": "Tauragė, Pramonės g. 6, 72324",
-          "a95": 1.67,
+          "a95": 1.6,
           "a98": null,
-          "diesel": 2.12,
+          "diesel": 2.1,
           "lpg": null,
-          "time": "2026-11-27 10:00:00",
+          "time": "2026-11-30 10:00:00",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -9313,24 +9313,24 @@
     {
       "id": "vlantana",
       "name": "Vlantana",
-      "best_a95": 1.64,
+      "best_a95": 1.63,
       "best_a98": null,
-      "best_diesel": 2.14,
+      "best_diesel": 2.13,
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-11-27 10:00:00",
+      "price_time": "2026-11-30 12:38:34",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
         {
           "city": "Gobergiškės k.",
           "address": "Gobergiškės k., Dvaro g. 1, 92498",
-          "a95": 1.64,
+          "a95": 1.63,
           "a98": null,
-          "diesel": 2.14,
+          "diesel": 2.13,
           "lpg": null,
-          "time": "2026-11-27 10:00:00",
+          "time": "2026-11-30 12:38:34",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
