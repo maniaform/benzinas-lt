@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-30 16:18",
-  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,559 Eur/l, kurią siūlo Baltic Petroleum. Kitos pigiausios alternatyvos yra Neste (1,574 Eur/l) bei Alauša, Degta ir Velseka (1,579 Eur/l).",
-  "summary_diesel": "Dyzelino kainos svyruoja nuo 2,019 iki 2,30 Eur/l, o pigiausias variantas yra Bonsa (2,019 Eur/l). Bendra situacija rodo, kad didžioji dalis degalinų siūlo kainas tarp 2,02 ir 2,10 Eur/l.",
+  "last_updated": "2026-12-01 07:30",
+  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,559 Eur/l, kurią siūlo Baltic Petroleum. Kitos pigiausios galimybės yra Alauša, Degta ir Velseka, kuriose kaina siekia 1,579 Eur/l.",
+  "summary_diesel": "Dyzelino kainos svyruoja nuo 2,019 iki 2,30 Eur/l, o pigiausi variantai randami Bonsa (2,019 Eur/l) bei Neste, Alauša ir Degta (2,024–2,029 Eur/l). Bendra situacija rodo, kad didžiosios tinklai siūlo konkurencingas kainas, o mažiausią kainą fiksuoja Bonsa.",
   "networks": [
     {
       "id": "viada",
