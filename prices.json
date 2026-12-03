@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-03 14:30",
-  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,569 Eur/l, kurią siūlo Baltic Petroleum, Degta ir Velseka. Šios kainos yra žymiai palankesnės nei vidutinė rinkos kaina, todėl verta atkreipti dėmesį į šiuos degalines tinklus.",
-  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,989 Eur/l iki 2,25 Eur/l, o mažiausią kainą (1,989 Eur/l) siūlo Baltic Petroleum. Bendra situacija rodo, kad dyzelinas yra brangesnis už benziną, tačiau tarp įmonių yra akivaizdžių kainų skirtumų.",
+  "last_updated": "2026-12-03 17:15",
+  "summary_petrol": "Mažiausia A95 benzino kaina – 1,569 € / l – fiksuota „Baltic Petroleum“, „Degta“ ir „Velseka“ degalinėse.",
+  "summary_diesel": "Dyzelino kaina žemiausia – 1,989 € / l – „Baltic Petroleum“; kitų stotelių kainos svyruoja nuo ~2,0 iki 2,25 € / l, todėl rinka šiek tiek brangesnė.",
   "networks": [
     {
       "id": "viada",
@@ -8576,13 +8576,13 @@
     {
       "id": "skulas",
       "name": "Skulas",
-      "best_a95": 1.589,
+      "best_a95": 1.62,
       "best_a98": null,
-      "best_diesel": 2.009,
+      "best_diesel": 2.08,
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-03 10:00:00",
+      "price_time": "2026-12-03 17:17:39",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -8591,20 +8591,20 @@
           "address": "Likiškėlių k., Kalninės g. 5, 62442",
           "a95": 1.62,
           "a98": null,
-          "diesel": 2.1,
+          "diesel": 2.08,
           "lpg": 1.02,
-          "time": "2026-12-03 10:00:00",
+          "time": "2026-12-03 17:17:39",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
         {
           "city": "Vilnius",
           "address": "Vilnius, J.Kazlausko g. 33, 08314",
-          "a95": 1.589,
+          "a95": 1.659,
           "a98": null,
-          "diesel": 2.009,
+          "diesel": 2.099,
           "lpg": 0.989,
-          "time": "2026-12-03 10:00:00",
+          "time": "2026-12-03 17:17:39",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -8615,40 +8615,40 @@
           "a98": null,
           "diesel": 2.1,
           "lpg": 1.03,
-          "time": "2026-12-03 10:00:00",
+          "time": "2026-12-03 17:17:39",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
         {
           "city": "Kaunas",
           "address": "Kaunas, Ašigalio g. 1A, 49161",
-          "a95": 1.599,
+          "a95": 1.649,
           "a98": null,
-          "diesel": 2.039,
-          "lpg": 0.969,
-          "time": "2026-12-03 10:00:00",
+          "diesel": 2.099,
+          "lpg": 0.989,
+          "time": "2026-12-03 17:17:39",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
         {
           "city": "Virbališkių k.",
           "address": "Virbališkių k., Verslo g. 2, 53458",
-          "a95": 1.62,
+          "a95": 1.64,
           "a98": null,
-          "diesel": 2.06,
+          "diesel": 2.09,
           "lpg": 0.99,
-          "time": "2026-12-03 10:00:00",
+          "time": "2026-12-03 17:17:39",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
         {
           "city": "Kaunas",
           "address": "Kaunas, Marvelės g. 106D, 46205",
-          "a95": 1.599,
+          "a95": 1.649,
           "a98": null,
-          "diesel": 2.049,
-          "lpg": 0.969,
-          "time": "2026-12-03 10:00:00",
+          "diesel": 2.099,
+          "lpg": 0.989,
+          "time": "2026-12-03 17:17:39",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -8658,15 +8658,15 @@
           "a95": 1.64,
           "a98": null,
           "diesel": 2.1,
-          "lpg": 0.99,
-          "time": "2026-12-03 10:00:00",
+          "lpg": 1.01,
+          "time": "2026-12-03 17:17:39",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/XIQDCGjd9kJrxCfzKu7fG7RMivP7gmd6QnAPlhme.png",
       "diff_lpg": 0.0,
-      "best_lpg": 0.969
+      "best_lpg": 0.989
     },
     {
       "id": "stateta",
