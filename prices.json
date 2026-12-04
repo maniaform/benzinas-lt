@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04 13:35",
-  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,549 Eur/l, kurią siūlo „Emsi“. Kitos pigiausios kainos fiksuojamos „Stateta“ (1,559 Eur/l) bei „Alauša“ ir „Degta“ (1,564 Eur/l).",
-  "summary_diesel": "Pigiausias dyzelinas kainuoja 1,990 Eur/l ir jį galima įsigyti „Jozita“ bei „Eu Verslas“ stotyse. Bendra dyzelino kainų situacija yra stabili, o vidutinė kaina siekia apie 2,08 Eur/l.",
+  "last_updated": "2026-12-04 16:16",
+  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,549 Eur/l, kurią siūlo „Emsi“. Kitos pigiausios alternatyvos yra „Stateta“ (1,559 Eur/l) bei „Alauša“ ir „Degta“ (1,564 Eur/l).",
+  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,990 Eur/l iki 2,250 Eur/l, o pigiausi variantai yra „Jozita“ ir „Eu Verslas“ (1,990 Eur/l). Bendra situacija rodo, kad didžiosios tinklai, tokie kaip „Neste“ ir „Baltic Petroleum“, taip pat siūlo konkurencingas kainas, artimas 2,00 Eur/l.",
   "networks": [
     {
       "id": "viada",
@@ -9338,30 +9338,30 @@
     {
       "id": "zibalas",
       "name": "Žibalas",
-      "best_a95": 1.78,
+      "best_a95": 1.76,
       "best_a98": null,
-      "best_diesel": 2.22,
+      "best_diesel": 2.18,
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-04 10:00:00",
+      "price_time": "2026-12-04 17:17:54",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
         {
           "city": "Jonava",
           "address": "Jonava, Taurostos g. 16A, 55195",
-          "a95": 1.78,
+          "a95": 1.76,
           "a98": null,
-          "diesel": 2.22,
-          "lpg": 1.12,
-          "time": "2026-12-04 10:00:00",
+          "diesel": 2.18,
+          "lpg": 1.14,
+          "time": "2026-12-04 17:17:54",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
       ],
       "diff_lpg": 0.0,
-      "best_lpg": 1.12
+      "best_lpg": 1.14
     },
     {
       "id": "uab-gindana-degalai-laivams",
