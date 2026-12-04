@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-03 17:15",
-  "summary_petrol": "Mažiausia A95 benzino kaina – 1,569 € / l – fiksuota „Baltic Petroleum“, „Degta“ ir „Velseka“ degalinėse.",
-  "summary_diesel": "Dyzelino kaina žemiausia – 1,989 € / l – „Baltic Petroleum“; kitų stotelių kainos svyruoja nuo ~2,0 iki 2,25 € / l, todėl rinka šiek tiek brangesnė.",
+  "last_updated": "2026-12-04 06:14",
+  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,569 Eur/l, kurią siūlo Baltic Petroleum, Degta ir Velseka. Šios kainos yra žymiai palankesnės nei vidutinės rinkos vertės, todėl verta atkreipti dėmesį į šiuos degalinės tinklus.",
+  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,989 Eur/l (Baltic Petroleum) iki 2,25 Eur/l (Vimijula), o dauguma degalinių siūlo kainas apie 2,07–2,10 Eur/l. Bendra situacija rodo, kad dyzelinas yra brangesnis už benziną, tačiau Baltijos regiono degalinės siūlo konkurencingiausias kainas.",
   "networks": [
     {
       "id": "viada",
@@ -8085,19 +8085,7 @@
       "price_time": "2026-11-26 10:00:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
-      "stations": [
-        {
-          "city": "Telšiai",
-          "address": "Telšiai, Masčio g. 21, 87139",
-          "a95": 1.725,
-          "a98": null,
-          "diesel": 2.155,
-          "lpg": 1.07,
-          "time": "2026-11-26 10:00:00",
-          "source": "Lietuvos energetikos agentūra (ena.lt)",
-          "source_url": "https://www.ena.lt"
-        }
-      ],
+      "stations": [],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/k9BJfjNcLtllVTlYNcS9GTiKAdV7jIlOUi88dxoP.png",
       "diff_lpg": 0.0,
       "best_lpg": 1.07
