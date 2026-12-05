@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04 16:16",
-  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,549 Eur/l, kurią siūlo „Emsi“. Kitos pigiausios alternatyvos yra „Stateta“ (1,559 Eur/l) bei „Alauša“ ir „Degta“ (1,564 Eur/l).",
-  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,990 Eur/l iki 2,250 Eur/l, o pigiausi variantai yra „Jozita“ ir „Eu Verslas“ (1,990 Eur/l). Bendra situacija rodo, kad didžiosios tinklai, tokie kaip „Neste“ ir „Baltic Petroleum“, taip pat siūlo konkurencingas kainas, artimas 2,00 Eur/l.",
+  "last_updated": "2026-12-05 06:12",
+  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,549 Eur/l, kurią siūlo „Emsi“. Kitos pigiausios alternatyvos yra „Stateta“ (1,559 Eur/l) bei „Alauša“, „Degta“ ir „Velseka“ (1,564 Eur/l).",
+  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,990 Eur/l iki 2,250 Eur/l, o pigiausi variantai randami „Jozita“ (1,990 Eur/l) bei „Eu Verslas“ (1,990 Eur/l) stotyse.",
   "networks": [
     {
       "id": "viada",
@@ -1747,17 +1747,6 @@
           "source_url": "https://www.ena.lt"
         },
         {
-          "city": "Panevėžys",
-          "address": "Panevėžys, Klaipėdos g. 92A, 37383",
-          "a95": 1.729,
-          "a98": null,
-          "diesel": 2.209,
-          "lpg": null,
-          "time": "2026-11-27 13:12:44",
-          "source": "Lietuvos energetikos agentūra (ena.lt)",
-          "source_url": "https://www.ena.lt"
-        },
-        {
           "city": "Utena",
           "address": "Utena, J. Basanavičiaus g. 108A, 28214",
           "a95": 1.679,
@@ -1941,17 +1930,6 @@
           "diesel": 2.179,
           "lpg": 1.1,
           "time": "2026-12-04 14:27:40",
-          "source": "Lietuvos energetikos agentūra (ena.lt)",
-          "source_url": "https://www.ena.lt"
-        },
-        {
-          "city": "Šiauliai",
-          "address": "Šiauliai, Vilniaus g. 62, 76251",
-          "a95": 1.719,
-          "a98": null,
-          "diesel": 2.179,
-          "lpg": null,
-          "time": "2026-11-27 13:12:44",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -2546,17 +2524,6 @@
           "diesel": 2.139,
           "lpg": null,
           "time": "2026-12-04 14:27:41",
-          "source": "Lietuvos energetikos agentūra (ena.lt)",
-          "source_url": "https://www.ena.lt"
-        },
-        {
-          "city": "Tauragė",
-          "address": "Tauragė, Dariaus ir Girėno g. 83A, 72192",
-          "a95": 1.709,
-          "a98": null,
-          "diesel": 2.169,
-          "lpg": null,
-          "time": "2026-11-27 13:12:44",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
