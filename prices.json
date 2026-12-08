@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07 16:22",
+  "last_updated": "2026-12-08 06:14",
   "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,549 Eur/l, kurią siūlo Baltic Petroleum. Kitos pigiausios kainos siekia 1,559–1,564 Eur/l ir fiksuojamos Emsi, Stateta, Neste bei Velseka degalinėse.",
-  "summary_diesel": "Pigiausias dyzelinas kainuoja 1,989 Eur/l Alauša degalinėje, o kitos žemos kainos (apie 1,994–1,999 Eur/l) pasiekiamos Neste, Circle K ir Bonsa. Bendra dyzelino kaina šalyje svyruoja nuo maždaug 1,99 iki 2,25 Eur/l.",
+  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,989 iki 2,25 Eur/l, o pigiausias variantas (1,989 Eur/l) randamas Alauša degalinėje. Bendra situacija rodo, kad didžiosios tinklai (Neste, Circle K) siūlo konkurencingas kainas, artimas 2 Eur/l ribai.",
   "networks": [
     {
       "id": "viada",
@@ -5960,17 +5960,6 @@
           "diesel": 2.069,
           "lpg": 1.039,
           "time": "2026-12-07 10:00:00",
-          "source": "Lietuvos energetikos agentūra (ena.lt)",
-          "source_url": "https://www.ena.lt"
-        },
-        {
-          "city": "Kaunas",
-          "address": "Kaunas, Minkovskių g. 132, 46245",
-          "a95": 1.699,
-          "a98": null,
-          "diesel": 2.139,
-          "lpg": 1.009,
-          "time": "2026-11-30 10:00:00",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
