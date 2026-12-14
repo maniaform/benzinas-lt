@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-14 07:15",
-  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,549 Eur/l, kurią siūlo „Emsi“. Kitos pigiausios alternatyvos yra „Saurida“ (1,570 Eur/l) bei „Baltic Petroleum“ ir „Stateta“ (1,579 Eur/l).",
-  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,990 Eur/l („Jozita“) iki 2,250 Eur/l („Vimijula“). Vidutinė rinka yra stabilus, tačiau pigiausi variantai dažniausiai pasitaiko mažesniuose tinkluose, o ne didžiuosiuose tinkluose.",
+  "last_updated": "2026-12-14 10:29",
+  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,549 Eur/l, kurią siūlo „Emsi“. Kitos pigiausios galimybės yra „Saurida“ (1,570 Eur/l) bei „Baltic Petroleum“ ir „Stateta“ (1,579 Eur/l).",
+  "summary_diesel": "Dyzelino kainos svyruoja apie 2,00–2,05 Eur/l, o mažiausią kainą (1,990 Eur/l) siūlo „Jozita“. Bendra situacija rodo, kad didžioji dalis degalinų dyzeliną parduoda už 2,05–2,15 Eur/l.",
   "networks": [
     {
       "id": "viada",
