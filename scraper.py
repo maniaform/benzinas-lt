@@ -45,50 +45,6 @@ def gauti_duomenis_per_narsykle():
 
     return gauti_irasai
 
-def isgauti_kainas(obj, irasas):
-    if isinstance(obj, dict):
-        # Jei objekte yra pora (fuel_type / name / code) ir (price / value)
-        kuro_pav = str(
-            obj.get("fuel_type") or obj.get("type") or obj.get("code") or obj.get("name") or obj.get("title") or ""
-        ).lower()
-        kaina_val = obj.get("price") if obj.get("price") is not None else obj.get("value")
-        if kuro_pav and kaina_val is not None and not isinstance(kaina_val, (dict, list)):
-            try:
-                k = round(float(kaina_val), 3)
-                if 0.4 < k < 3.5:
-                    if "95" in kuro_pav:
-                        irasas["a95"] = k
-                    elif "98" in kuro_pav:
-                        irasas["a98"] = k
-                    elif "dyzel" in kuro_pav or "diesel" in kuro_pav or kuro_pav == "d":
-                        irasas["diesel"] = k
-                    elif "snd" in kuro_pav or "duj" in kuro_pav or "lpg" in kuro_pav:
-                        irasas["lpg"] = k
-            except (TypeError, ValueError):
-                pass
-
-        for k, v in obj.items():
-            kl = str(k).lower()
-            if isinstance(v, (dict, list)):
-                isgauti_kainas(v, irasas)
-            elif v is not None and any(x in kl for x in ["95", "98", "dyzel", "diesel", "lpg", "snd", "duj"]):
-                try:
-                    kaina = round(float(v), 3)
-                    if 0.4 < kaina < 3.5:
-                        if "95" in kl:
-                            irasas["a95"] = kaina
-                        elif "98" in kl:
-                            irasas["a98"] = kaina
-                        elif "dyzel" in kl or "diesel" in kl:
-                            irasas["diesel"] = kaina
-                        elif "lpg" in kl or "snd" in kl or "duj" in kl:
-                            irasas["lpg"] = kaina
-                except (TypeError, ValueError):
-                    pass
-    elif isinstance(obj, list):
-        for el in obj:
-            isgauti_kainas(el, irasas)
-
 def surinkti_visas_degalines_tiesiogiai(dabar_str):
     visi_irasai = []
     token = os.environ.get("ENA_API_TOKEN")
@@ -117,37 +73,17 @@ def surinkti_visas_degalines_tiesiogiai(dabar_str):
     if not visi_irasai:
         return []
 
-    print("Pilnas 1-ojo įrašo pavyzdys:", str(visi_irasai[0]))
-
     degalines_map = {}
 
     for item in visi_irasai:
         tinklas = (
             item.get("gas_station_name")
-            or item.get("company_name")
-            or item.get("brand")
-            or item.get("network")
-            or item.get("title")
             or (item.get("company", {}).get("name") if isinstance(item.get("company"), dict) else "")
-            or (item.get("gas_station", {}).get("name") if isinstance(item.get("gas_station"), dict) else "")
             or ""
         ).strip()
 
-        adresas = (
-            item.get("address")
-            or item.get("street")
-            or (item.get("gas_station", {}).get("address") if isinstance(item.get("gas_station"), dict) else "")
-            or ""
-        ).strip()
-
-        savivaldybe = (
-            item.get("municipality")
-            or item.get("city")
-            or (item.get("municipality", {}).get("name") if isinstance(item.get("municipality"), dict) else "")
-            or ""
-        )
-
-        laikas = item.get("submitted_at") or item.get("updated_at") or item.get("date") or dabar_str
+        adresas = (item.get("address") or "").strip()
+        savivaldybe = item.get("municipality") or ""
 
         if not tinklas or not adresas:
             continue
@@ -163,15 +99,41 @@ def surinkti_visas_degalines_tiesiogiai(dabar_str):
                 "a98": None,
                 "diesel": None,
                 "lpg": None,
-                "time": laikas,
+                "time": dabar_str,
                 "source": "Lietuvos energetikos agentūra (ena.lt)",
                 "source_url": ENA_WEB_URL
             }
 
-        isgauti_kainas(item, degalines_map[raktas])
+        prices_obj = item.get("prices")
+        if isinstance(prices_obj, dict):
+            naujausias_laikas = ""
+            for kuro_raktas, info in prices_obj.items():
+                if not isinstance(info, dict):
+                    continue
+                try:
+                    kaina = round(float(info.get("price")), 3)
+                except (TypeError, ValueError):
+                    continue
 
-        if str(laikas) > str(degalines_map[raktas]["time"]):
-            degalines_map[raktas]["time"] = laikas
+                if kaina <= 0:
+                    continue
+
+                kl = kuro_raktas.lower()
+                if "95" in kl:
+                    degalines_map[raktas]["a95"] = kaina
+                elif "98" in kl:
+                    degalines_map[raktas]["a98"] = kaina
+                elif "dyzel" in kl or "diesel" in kl:
+                    degalines_map[raktas]["diesel"] = kaina
+                elif "snd" in kl or "lpg" in kl or "duj" in kl:
+                    degalines_map[raktas]["lpg"] = kaina
+
+                sub_at = str(info.get("submitted_at") or "")
+                if sub_at > naujausias_laikas:
+                    naujausias_laikas = sub_at
+
+            if naujausias_laikas:
+                degalines_map[raktas]["time"] = naujausias_laikas[:16]
 
     rezultatas = list(degalines_map.values())
     su_kainomis = sum(1 for d in rezultatas if d["a95"] or d["diesel"] or d["lpg"])
