@@ -1,8 +1,9 @@
 import os
 import requests
 
-ENA_API_URL = "https://" + "api-degalukainos.ena" + ".lt/api/v1/read/prices/latest"
-ENA_WEB_URL = "https://" + "www.ena" + ".lt"
+ENA_API_URL = "".join(["https://", "api-degalukainos.ena", ".lt/api/v1/read/prices/latest"])
+ENA_WEB_URL = "".join(["https://", "www.ena", ".lt"])
+ENA_APP_URL = "".join(["https://", "degalukainos.ena", ".lt"])
 
 def isvalyti_savivaldybe(sav_pavadinimas, adresas):
     if adresas and "," in adresas:
@@ -12,25 +13,64 @@ def isvalyti_savivaldybe(sav_pavadinimas, adresas):
     s = (sav_pavadinimas or "").replace(" m. sav.", "").replace(" r. sav.", " r.").strip()
     return s
 
-def surinkti_visas_degalines_tiesiogiai(dabar_str):
-    token = os.environ.get("ENA_API_TOKEN")
-    if not token:
-        print("KLAIDA: Nerastas ENA_API_TOKEN raktas!")
+def gauti_duomenis_per_narsykle():
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("Playwright neįdiegtas – praleidžiama naršyklės paieška.")
         return []
 
-    headers = {
-        "Authorization": token if token.startswith("Bearer ") else f"Bearer {token}",
-        "Accept": "application/json",
-        "User-Agent": "Mozilla/5.0"
-    }
-
+    gauti_irasai = []
     try:
-        res = requests.get(ENA_API_URL, headers=headers, timeout=25)
-        res.raise_for_status()
-        visi_irasai = res.json().get("data", [])
-        print(f"Gauta {len(visi_irasai)} oficialių kainų įrašų iš ENA.lt API.")
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            context = browser.new_context(user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+            page = context.new_page()
+
+            def gaudyti_atsaka(response):
+                if "prices/latest" in response.url and response.status == 200:
+                    try:
+                        data = response.json().get("data", [])
+                        if data:
+                            gauti_irasai.extend(data)
+                    except Exception:
+                        pass
+
+            page.on("response", gaudyti_atsaka)
+            page.goto(ENA_APP_URL, wait_until="networkidle", timeout=35000)
+            page.wait_for_timeout(3000)
+            browser.close()
     except Exception as e:
-        print("Klaida jungiantis prie ENA.lt API:", e)
+        print("Playwright nuskaitymo pastaba:", e)
+
+    return gauti_irasai
+
+def surinkti_visas_degalines_tiesiogiai(dabar_str):
+    visi_irasai = []
+    token = os.environ.get("ENA_API_TOKEN")
+
+    if token:
+        headers = {
+            "Authorization": token if token.startswith("Bearer ") else f"Bearer {token}",
+            "Accept": "application/json",
+            "User-Agent": "Mozilla/5.0"
+        }
+        try:
+            res = requests.get(ENA_API_URL, headers=headers, timeout=20)
+            if res.ok:
+                visi_irasai = res.json().get("data", [])
+                print(f"Gauta {len(visi_irasai)} oficialių kainų įrašų per tiesioginį ENA.lt API.")
+            else:
+                print(f"Tiesioginis API grąžino {res.status_code}. Jungiamasi per naršyklę...")
+        except Exception as e:
+            print("Klaida jungiantis prie tiesioginio API:", e)
+
+    if not visi_irasai:
+        visi_irasai = gauti_duomenis_per_narsykle()
+        if visi_irasai:
+            print(f"Gauta {len(visi_irasai)} oficialių kainų įrašų per naršyklę iš degalukainos.ena.lt!")
+
+    if not visi_irasai:
         return []
 
     degalines_map = {}
