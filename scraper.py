@@ -45,6 +45,50 @@ def gauti_duomenis_per_narsykle():
 
     return gauti_irasai
 
+def isgauti_kainas(obj, irasas):
+    if isinstance(obj, dict):
+        # Jei objekte yra pora (fuel_type / name / code) ir (price / value)
+        kuro_pav = str(
+            obj.get("fuel_type") or obj.get("type") or obj.get("code") or obj.get("name") or obj.get("title") or ""
+        ).lower()
+        kaina_val = obj.get("price") if obj.get("price") is not None else obj.get("value")
+        if kuro_pav and kaina_val is not None and not isinstance(kaina_val, (dict, list)):
+            try:
+                k = round(float(kaina_val), 3)
+                if 0.4 < k < 3.5:
+                    if "95" in kuro_pav:
+                        irasas["a95"] = k
+                    elif "98" in kuro_pav:
+                        irasas["a98"] = k
+                    elif "dyzel" in kuro_pav or "diesel" in kuro_pav or kuro_pav == "d":
+                        irasas["diesel"] = k
+                    elif "snd" in kuro_pav or "duj" in kuro_pav or "lpg" in kuro_pav:
+                        irasas["lpg"] = k
+            except (TypeError, ValueError):
+                pass
+
+        for k, v in obj.items():
+            kl = str(k).lower()
+            if isinstance(v, (dict, list)):
+                isgauti_kainas(v, irasas)
+            elif v is not None and any(x in kl for x in ["95", "98", "dyzel", "diesel", "lpg", "snd", "duj"]):
+                try:
+                    kaina = round(float(v), 3)
+                    if 0.4 < kaina < 3.5:
+                        if "95" in kl:
+                            irasas["a95"] = kaina
+                        elif "98" in kl:
+                            irasas["a98"] = kaina
+                        elif "dyzel" in kl or "diesel" in kl:
+                            irasas["diesel"] = kaina
+                        elif "lpg" in kl or "snd" in kl or "duj" in kl:
+                            irasas["lpg"] = kaina
+                except (TypeError, ValueError):
+                    pass
+    elif isinstance(obj, list):
+        for el in obj:
+            isgauti_kainas(el, irasas)
+
 def surinkti_visas_degalines_tiesiogiai(dabar_str):
     visi_irasai = []
     token = os.environ.get("ENA_API_TOKEN")
@@ -73,12 +117,11 @@ def surinkti_visas_degalines_tiesiogiai(dabar_str):
     if not visi_irasai:
         return []
 
-    print("Pirmo įrašo pavyzdys iš ENA.lt:", str(visi_irasai[0])[:350])
+    print("Pilnas 1-ojo įrašo pavyzdys:", str(visi_irasai[0]))
 
     degalines_map = {}
 
     for item in visi_irasai:
-        # Atpažįstame įvairius galimus laukų pavadinimus naujame ENA API
         tinklas = (
             item.get("gas_station_name")
             or item.get("company_name")
@@ -125,46 +168,12 @@ def surinkti_visas_degalines_tiesiogiai(dabar_str):
                 "source_url": ENA_WEB_URL
             }
 
-        # Atvejis A: kiekvienai kuro rūšiai atskiras įrašas su 'price'
-        kuro_rusis = str(item.get("fuel_type") or item.get("fuel") or item.get("product") or "").lower()
-        if "price" in item and item.get("price") is not None:
-            try:
-                kaina = round(float(item.get("price")), 3)
-                if kaina > 0:
-                    if "95" in kuro_rusis:
-                        degalines_map[raktas]["a95"] = kaina
-                    elif "98" in kuro_rusis:
-                        degalines_map[raktas]["a98"] = kaina
-                    elif "dyzel" in kuro_rusis or "diesel" in kuro_rusis:
-                        degalines_map[raktas]["diesel"] = kaina
-                    elif "snd" in kuro_rusis or "duj" in kuro_rusis or "lpg" in kuro_rusis:
-                        degalines_map[raktas]["lpg"] = kaina
-            except (TypeError, ValueError):
-                pass
-
-        # Atvejis B: visos kuro kainos viename objekte (pvz. price_95, price_diesel ir pan.)
-        for k, v in item.items():
-            if v is None:
-                continue
-            kl = k.lower()
-            if any(x in kl for x in ["95", "98", "dyzel", "diesel", "lpg", "snd", "duj"]):
-                try:
-                    kaina = round(float(v), 3)
-                    if 0.4 < kaina < 3.5:
-                        if "95" in kl:
-                            degalines_map[raktas]["a95"] = kaina
-                        elif "98" in kl:
-                            degalines_map[raktas]["a98"] = kaina
-                        elif "dyzel" in kl or "diesel" in kl:
-                            degalines_map[raktas]["diesel"] = kaina
-                        elif "lpg" in kl or "snd" in kl or "duj" in kl:
-                            degalines_map[raktas]["lpg"] = kaina
-                except (TypeError, ValueError):
-                    pass
+        isgauti_kainas(item, degalines_map[raktas])
 
         if str(laikas) > str(degalines_map[raktas]["time"]):
             degalines_map[raktas]["time"] = laikas
 
     rezultatas = list(degalines_map.values())
-    print(f"Sugrupuota į {len(rezultatas)} unikalių Lietuvos degalinių!")
+    su_kainomis = sum(1 for d in rezultatas if d["a95"] or d["diesel"] or d["lpg"])
+    print(f"Sugrupuota į {len(rezultatas)} degalinių (iš jų su kainomis: {su_kainomis})!")
     return rezultatas
