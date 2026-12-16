@@ -73,21 +73,40 @@ def surinkti_visas_degalines_tiesiogiai(dabar_str):
     if not visi_irasai:
         return []
 
+    print("Pirmo įrašo pavyzdys iš ENA.lt:", str(visi_irasai[0])[:350])
+
     degalines_map = {}
 
     for item in visi_irasai:
-        tinklas = (item.get("gas_station_name") or item.get("company_name") or "").strip()
-        adresas = (item.get("address") or "").strip()
-        savivaldybe = item.get("municipality") or ""
-        kuro_rusis = (item.get("fuel_type") or "").lower()
-        laikas = item.get("submitted_at") or dabar_str
-        
-        try:
-            kaina = round(float(item.get("price")), 3)
-        except (TypeError, ValueError):
-            continue
+        # Atpažįstame įvairius galimus laukų pavadinimus naujame ENA API
+        tinklas = (
+            item.get("gas_station_name")
+            or item.get("company_name")
+            or item.get("brand")
+            or item.get("network")
+            or item.get("title")
+            or (item.get("company", {}).get("name") if isinstance(item.get("company"), dict) else "")
+            or (item.get("gas_station", {}).get("name") if isinstance(item.get("gas_station"), dict) else "")
+            or ""
+        ).strip()
 
-        if not tinklas or not adresas or kaina <= 0:
+        adresas = (
+            item.get("address")
+            or item.get("street")
+            or (item.get("gas_station", {}).get("address") if isinstance(item.get("gas_station"), dict) else "")
+            or ""
+        ).strip()
+
+        savivaldybe = (
+            item.get("municipality")
+            or item.get("city")
+            or (item.get("municipality", {}).get("name") if isinstance(item.get("municipality"), dict) else "")
+            or ""
+        )
+
+        laikas = item.get("submitted_at") or item.get("updated_at") or item.get("date") or dabar_str
+
+        if not tinklas or not adresas:
             continue
 
         raktas = f"{tinklas.lower()}_{adresas.lower()}"
@@ -106,16 +125,44 @@ def surinkti_visas_degalines_tiesiogiai(dabar_str):
                 "source_url": ENA_WEB_URL
             }
 
-        if "95" in kuro_rusis:
-            degalines_map[raktas]["a95"] = kaina
-        elif "98" in kuro_rusis:
-            degalines_map[raktas]["a98"] = kaina
-        elif "dyzel" in kuro_rusis:
-            degalines_map[raktas]["diesel"] = kaina
-        elif "snd" in kuro_rusis or "duj" in kuro_rusis or "lpg" in kuro_rusis:
-            degalines_map[raktas]["lpg"] = kaina
+        # Atvejis A: kiekvienai kuro rūšiai atskiras įrašas su 'price'
+        kuro_rusis = str(item.get("fuel_type") or item.get("fuel") or item.get("product") or "").lower()
+        if "price" in item and item.get("price") is not None:
+            try:
+                kaina = round(float(item.get("price")), 3)
+                if kaina > 0:
+                    if "95" in kuro_rusis:
+                        degalines_map[raktas]["a95"] = kaina
+                    elif "98" in kuro_rusis:
+                        degalines_map[raktas]["a98"] = kaina
+                    elif "dyzel" in kuro_rusis or "diesel" in kuro_rusis:
+                        degalines_map[raktas]["diesel"] = kaina
+                    elif "snd" in kuro_rusis or "duj" in kuro_rusis or "lpg" in kuro_rusis:
+                        degalines_map[raktas]["lpg"] = kaina
+            except (TypeError, ValueError):
+                pass
 
-        if laikas > degalines_map[raktas]["time"]:
+        # Atvejis B: visos kuro kainos viename objekte (pvz. price_95, price_diesel ir pan.)
+        for k, v in item.items():
+            if v is None:
+                continue
+            kl = k.lower()
+            if any(x in kl for x in ["95", "98", "dyzel", "diesel", "lpg", "snd", "duj"]):
+                try:
+                    kaina = round(float(v), 3)
+                    if 0.4 < kaina < 3.5:
+                        if "95" in kl:
+                            degalines_map[raktas]["a95"] = kaina
+                        elif "98" in kl:
+                            degalines_map[raktas]["a98"] = kaina
+                        elif "dyzel" in kl or "diesel" in kl:
+                            degalines_map[raktas]["diesel"] = kaina
+                        elif "lpg" in kl or "snd" in kl or "duj" in kl:
+                            degalines_map[raktas]["lpg"] = kaina
+                except (TypeError, ValueError):
+                    pass
+
+        if str(laikas) > str(degalines_map[raktas]["time"]):
             degalines_map[raktas]["time"] = laikas
 
     rezultatas = list(degalines_map.values())
