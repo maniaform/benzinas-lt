@@ -43,6 +43,11 @@ def paleisti_kainu_atnaujinima():
 
     visos_naujos_degalines = surinkti_visas_degalines_tiesiogiai(dabar)
 
+    # SAUGIKLIS: jei ENA.lt negrąžino naujų duomenų, neperrašome esamo prices.json
+    if not visos_naujos_degalines or len(visos_naujos_degalines) < 10:
+        print(f"Gauta per mažai naujų degalinių ({len(visos_naujos_degalines) if visos_naujos_degalines else 0}). Esamos kainos išsaugomos nepakeistos.")
+        return
+
     tinklai_dict = {}
     for net in seni_duomenys.get("networks", []):
         tinklai_dict[net["id"]] = net
@@ -71,7 +76,7 @@ def paleisti_kainu_atnaujinima():
                 "diff_lpg": 0,
                 "price_time": dabar,
                 "source_name": st.get("source") or "Lietuvos energetikos agentūra (ena.lt)",
-                "source_url": st.get("source_url") or "https://" + "www.ena" + ".lt",
+                "source_url": st.get("source_url") or "".join(["https://", "www.ena", ".lt"]),
                 "stations": []
             }
 
@@ -89,7 +94,7 @@ def paleisti_kainu_atnaujinima():
             "lpg": st.get("lpg"),
             "time": st.get("time") or dabar,
             "source": st.get("source") or "Lietuvos energetikos agentūra (ena.lt)",
-            "source_url": st.get("source_url") or "https://" + "www.ena" + ".lt"
+            "source_url": st.get("source_url") or "".join(["https://", "www.ena", ".lt"])
         }
 
         naujas_raktas = normalizuoti_adresa(naujas_adresas, naujas_miestas)
@@ -178,9 +183,6 @@ def paleisti_kainu_atnaujinima():
 
     generuoti_kuro_seo(galutinis)
     print(f"Visi tinklai ({len(atnaujinti_tinklai)}) ir SEO puslapiai sėkmingai atnaujinti!")
-
-if __name__ == "__main__":
-    paleisti_kainu_atnaujinima()
 
 if __name__ == "__main__":
     paleisti_kainu_atnaujinima()
