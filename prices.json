@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-16 12:29",
-  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,499 Eur/l ir ji fiksuojama „Alauša“ degalinėje. Kitos pigiausios alternatyvos yra „Baltic Petroleum“, „Degta“, „Stateta“ ir „Velseka“, kuriose kaina siekia 1,529 Eur/l.",
-  "summary_diesel": "Pigiausias dyzelinas kainuoja 1,874 Eur/l ir jį galima įsigyti „Alauša“ degalinėje. Bendra situacija rodo, kad didžiosios tinklai, tokie kaip „Orlen“ ir „Neste“, taip pat siūlo konkurencingas kainas, esančias žemiau rinkos vidurkio.",
+  "last_updated": "2026-12-16 13:09",
+  "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,499 Eur/l ir ji fiksuojama „Alauša“ degalinėje. Kitos pigiausios alternatyvos yra „Baltic Petroleum“ ir „Jozita“, kur kainos siekia apie 1,52–1,53 Eur/l.",
+  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,874 Eur/l („Alauša“) iki 2,219 Eur/l („Kriketas“), o vidutinė rinkos kaina yra apie 2,00 Eur/l. Pigiausias dyzelinas taip pat siūlomas „Alauša“ ir „Baltic Petroleum“ degalinėse.",
   "networks": [
     {
       "id": "viada",
@@ -1554,10 +1554,10 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_a95": 0.06,
-      "diff_diesel": 0.01,
+      "diff_a95": 0.0,
+      "diff_diesel": 0.0,
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/NqdMHAZsHLPqUeDXNk18yCkVCJVCiK6dbVc7TzAd.png",
-      "diff_lpg": -0.01,
+      "diff_lpg": 0.0,
       "best_lpg": 1.029
     },
     {
@@ -2545,7 +2545,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -2572,10 +2572,10 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_a95": 0.04,
-      "diff_diesel": -0.015,
+      "diff_a95": 0.0,
+      "diff_diesel": 0.0,
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/ip8moBFDyrIxcWnsSDmksXUDhbVGmdwJDbeYeIs8.png",
-      "diff_lpg": -0.029,
+      "diff_lpg": 0.0,
       "best_lpg": 1.01
     },
     {
@@ -3491,8 +3491,8 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_a95": 0.01,
-      "diff_diesel": -0.035,
+      "diff_a95": 0.0,
+      "diff_diesel": 0.0,
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/IjggNIvuQ9mfmjxxzfU8CvmxjwjS1Aup3N2WUEz8.png"
     },
     {
@@ -3836,10 +3836,10 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_a95": -0.01,
-      "diff_diesel": -0.13,
+      "diff_a95": 0.0,
+      "diff_diesel": 0.0,
       "logo_url": "https://api-degalukainos.ena.lt/storage/gas_stations/JORHLpHqCnmZoS9rCeb4TzCQGuQxr3fLPHQMNdkD.png",
-      "diff_lpg": -0.03,
+      "diff_lpg": 0.0,
       "best_lpg": 0.959
     },
     {
@@ -4194,10 +4194,10 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_a95": -0.13,
-      "diff_diesel": -0.18,
+      "diff_a95": 0.0,
+      "diff_diesel": 0.0,
       "logo_url": "https://api-degalukainos.ena.lt/storage/gas_stations/SM9Izp6p56oDV4qb7BBscYK4z43g9HKIWyKhc3sP.png",
-      "diff_lpg": -0.08,
+      "diff_lpg": 0.0,
       "best_lpg": 0.89
     },
     {
@@ -4206,9 +4206,9 @@
       "best_a95": 1.69,
       "best_a98": null,
       "best_diesel": 2.1,
-      "diff_a95": -0.07,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.08,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4237,7 +4237,7 @@
       "best_diesel": 2.02,
       "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.04,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4263,9 +4263,9 @@
       "best_a95": 1.67,
       "best_a98": null,
       "best_diesel": 2.1,
-      "diff_a95": 0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.02,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4294,7 +4294,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -4305,7 +4305,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -4319,9 +4319,9 @@
       "best_a95": 1.62,
       "best_a98": null,
       "best_diesel": 2.04,
-      "diff_a95": -0.07,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.11,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4338,7 +4338,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": -0.03,
+      "diff_lpg": 0.0,
       "best_lpg": 1.02
     },
     {
@@ -4347,9 +4347,9 @@
       "best_a95": 1.74,
       "best_a98": null,
       "best_diesel": 2.16,
-      "diff_a95": -0.06,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.01,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4373,9 +4373,9 @@
       "best_a95": 1.62,
       "best_a98": null,
       "best_diesel": 2.0,
-      "diff_a95": -0.03,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.1,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4399,9 +4399,9 @@
       "best_a95": 1.679,
       "best_a98": null,
       "best_diesel": 2.099,
-      "diff_a95": 0.08,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": 0.04,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4488,9 +4488,9 @@
       "best_a95": 1.499,
       "best_a98": null,
       "best_diesel": 1.874,
-      "diff_a95": -0.07,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.115,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4794,7 +4794,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/GwbYfBRG5gEqiFTYGEs7PugMhMnws1hYyP2XASZ6.png",
-      "diff_lpg": -0.1,
+      "diff_lpg": 0.0,
       "best_lpg": 0.899
     },
     {
@@ -4806,7 +4806,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -4817,7 +4817,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -4834,7 +4834,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -4845,7 +4845,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -4859,9 +4859,9 @@
       "best_a95": 1.614,
       "best_a98": null,
       "best_diesel": 1.984,
-      "diff_a95": 0.019,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.15,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -4967,7 +4967,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/W296AGSJFdIBb5Q2Io3x4Y65bTdY142rg6UNYg70.png",
-      "diff_lpg": -0.021,
+      "diff_lpg": 0.0,
       "best_lpg": 1.009
     },
     {
@@ -4976,9 +4976,9 @@
       "best_a95": 1.669,
       "best_a98": null,
       "best_diesel": 2.099,
-      "diff_a95": 0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.03,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -5005,9 +5005,9 @@
       "best_a95": 1.552,
       "best_a98": null,
       "best_diesel": 1.943,
-      "diff_a95": -0.046,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.125,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -5032,9 +5032,9 @@
       "best_a95": 1.529,
       "best_a98": null,
       "best_diesel": 1.879,
-      "diff_a95": -0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.17,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -6075,7 +6075,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/fw7Ilu4sHHNDsBUMYGXxn9bRHD280Wn7aujdkVW2.png",
-      "diff_lpg": -0.03,
+      "diff_lpg": 0.0,
       "best_lpg": 0.959
     },
     {
@@ -6084,9 +6084,9 @@
       "best_a95": 1.539,
       "best_a98": null,
       "best_diesel": 1.899,
-      "diff_a95": -0.06,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.1,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 11:18",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -6126,7 +6126,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/1gIuQYg47meXA0QwAiwLH3sHT2kXLv7edYXlvJ12.png",
-      "diff_lpg": -0.05,
+      "diff_lpg": 0.0,
       "best_lpg": 0.92
     },
     {
@@ -6135,9 +6135,9 @@
       "best_a95": 1.66,
       "best_a98": null,
       "best_diesel": 2.08,
-      "diff_a95": -0.019,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.059,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -6174,9 +6174,9 @@
       "best_a95": 1.609,
       "best_a98": null,
       "best_diesel": 1.999,
-      "diff_a95": -0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.13,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -6215,7 +6215,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": -0.04,
+      "diff_lpg": 0.0,
       "best_lpg": 0.979
     },
     {
@@ -6224,9 +6224,9 @@
       "best_a95": 1.529,
       "best_a98": null,
       "best_diesel": 1.899,
-      "diff_a95": -0.11,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.2,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -6266,7 +6266,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/gas_stations/3kxV3VzQyiJKZ2nseBU9aq5FIKUtQ8UOrFraN44g.png",
-      "diff_lpg": -0.1,
+      "diff_lpg": 0.0,
       "best_lpg": 0.899
     },
     {
@@ -6304,9 +6304,9 @@
       "best_a95": 1.599,
       "best_a98": null,
       "best_diesel": 1.999,
-      "diff_a95": -0.03,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.08,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -6396,7 +6396,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": -0.03,
+      "diff_lpg": 0.0,
       "best_lpg": 0.94
     },
     {
@@ -6433,9 +6433,9 @@
       "best_a95": 1.539,
       "best_a98": null,
       "best_diesel": 1.979,
-      "diff_a95": -0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.06,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -6992,7 +6992,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/gas_stations/w8fxpV23fRAPwb5WyT6h9kQ8jYZy5Up42UTBhsWb.png",
-      "diff_lpg": -0.009,
+      "diff_lpg": 0.0,
       "best_lpg": 0.99
     },
     {
@@ -7003,7 +7003,7 @@
       "best_diesel": 2.03,
       "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.04,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7164,7 +7164,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/gas_stations/gxGdFVhHCi4y2XFtiJgshyqoFtsAhWqI601gtb7L.png",
-      "diff_lpg": 0.05,
+      "diff_lpg": 0.0,
       "best_lpg": 1.04
     },
     {
@@ -7175,7 +7175,7 @@
       "best_diesel": 2.01,
       "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.069,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7292,7 +7292,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/gas_stations/lXnO5iRy1hF1Prxx9yklPViWDWnorEZWon7HY14k.png",
-      "diff_lpg": 0.02,
+      "diff_lpg": 0.0,
       "best_lpg": 1.01
     },
     {
@@ -7301,9 +7301,9 @@
       "best_a95": 1.52,
       "best_a98": null,
       "best_diesel": 1.899,
-      "diff_a95": -0.07,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.161,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7354,7 +7354,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/dFCx5zJXZL4tBDuLJEa9TKMOrQ6OapqWNfSpBe0t.png",
-      "diff_lpg": -0.139,
+      "diff_lpg": 0.0,
       "best_lpg": 0.9
     },
     {
@@ -7363,9 +7363,9 @@
       "best_a95": 1.65,
       "best_a98": null,
       "best_diesel": 2.08,
-      "diff_a95": 0.051,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": 0.021,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7493,7 +7493,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -7504,7 +7504,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -7518,7 +7518,7 @@
       "best_a95": 1.66,
       "best_a98": null,
       "best_diesel": 2.14,
-      "diff_a95": -0.03,
+      "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
@@ -7546,9 +7546,9 @@
       "best_a95": 1.62,
       "best_a98": null,
       "best_diesel": 2.04,
-      "diff_a95": 0.03,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.05,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7573,9 +7573,9 @@
       "best_a95": 1.58,
       "best_a98": null,
       "best_diesel": 1.96,
-      "diff_a95": -0.04,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.11,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7637,7 +7637,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/TrYalEiBzmFpuD5QNjDzHbgP7O5E2nNrqORyC6Ms.png",
-      "diff_lpg": -0.03,
+      "diff_lpg": 0.0,
       "best_lpg": 0.91
     },
     {
@@ -7646,7 +7646,7 @@
       "best_a95": 1.65,
       "best_a98": null,
       "best_diesel": 2.09,
-      "diff_a95": 0.01,
+      "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
@@ -7666,7 +7666,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/s5UNYLX2q0w5nGU3H48u0ZfRaZlji7hhKNxQ3YGU.png",
-      "diff_lpg": -0.02,
+      "diff_lpg": 0.0,
       "best_lpg": 1.05
     },
     {
@@ -7675,9 +7675,9 @@
       "best_a95": 1.61,
       "best_a98": null,
       "best_diesel": 2.06,
-      "diff_a95": -0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.03,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7725,9 +7725,9 @@
       "best_a95": 1.65,
       "best_a98": null,
       "best_diesel": 2.05,
-      "diff_a95": -0.05,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.1,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7794,7 +7794,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/j4EJ8FRScXyKN536N6Xi4Ci7zaRUHSFsi6OOLWq2.png",
-      "diff_lpg": -0.03,
+      "diff_lpg": 0.0,
       "best_lpg": 0.98
     },
     {
@@ -7803,9 +7803,9 @@
       "best_a95": 1.56,
       "best_a98": null,
       "best_diesel": 1.969,
-      "diff_a95": -0.029,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.1,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7855,7 +7855,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": -0.04,
+      "diff_lpg": 0.0,
       "best_lpg": 0.96
     },
     {
@@ -7864,9 +7864,9 @@
       "best_a95": 1.659,
       "best_a98": null,
       "best_diesel": 2.079,
-      "diff_a95": -0.06,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.08,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7927,7 +7927,7 @@
       "best_diesel": 2.09,
       "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.02,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -7954,7 +7954,7 @@
       "diff_a95": 0,
       "diff_a98": 0,
       "diff_diesel": 0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -7965,7 +7965,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -7976,7 +7976,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -8029,9 +8029,9 @@
       "best_a95": 1.695,
       "best_a98": null,
       "best_diesel": 2.089,
-      "diff_a95": -0.009,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.106,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -8048,7 +8048,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": -0.02,
+      "diff_lpg": 0.0,
       "best_lpg": 1.079
     },
     {
@@ -8074,9 +8074,9 @@
       "best_a95": 1.58,
       "best_a98": null,
       "best_diesel": 1.96,
-      "diff_a95": -0.129,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.199,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -8104,7 +8104,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": -0.04,
+      "diff_lpg": 0.0,
       "best_lpg": 1.02
     },
     {
@@ -8113,9 +8113,9 @@
       "best_a95": 1.59,
       "best_a98": null,
       "best_diesel": 2.02,
-      "diff_a95": -0.04,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.06,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -8144,7 +8144,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/y6Pwodk4C9qNlAyrqRetciamBLYTw9Xh99qjFldU.png",
-      "diff_lpg": -0.02,
+      "diff_lpg": 0.0,
       "best_lpg": 1.02
     },
     {
@@ -8155,7 +8155,7 @@
       "best_diesel": 1.92,
       "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.12,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 12:39",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -8536,7 +8536,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/tkTig8LdoLCx1rJBDKqZ258OWJlIcdAu5MxTkWJe.png",
-      "diff_lpg": -0.03,
+      "diff_lpg": 0.0,
       "best_lpg": 0.94
     },
     {
@@ -8545,9 +8545,9 @@
       "best_a95": 1.55,
       "best_a98": null,
       "best_diesel": 1.93,
-      "diff_a95": -0.029,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.069,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -8631,7 +8631,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/XIQDCGjd9kJrxCfzKu7fG7RMivP7gmd6QnAPlhme.png",
-      "diff_lpg": -0.069,
+      "diff_lpg": 0.0,
       "best_lpg": 0.9
     },
     {
@@ -8640,9 +8640,9 @@
       "best_a95": 1.529,
       "best_a98": null,
       "best_diesel": 1.929,
-      "diff_a95": -0.03,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.11,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 11:47",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -8792,7 +8792,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/dtf0ZD7fuh6KYc6MSnzNzL26Sf23m8O0f4B8rOap.png",
-      "diff_lpg": -0.05,
+      "diff_lpg": 0.0,
       "best_lpg": 0.999
     },
     {
@@ -8803,7 +8803,7 @@
       "best_diesel": 2.129,
       "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.05,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -8820,7 +8820,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": -0.039,
+      "diff_lpg": 0.0,
       "best_lpg": 1.09
     },
     {
@@ -8829,9 +8829,9 @@
       "best_a95": 1.72,
       "best_a98": null,
       "best_diesel": 2.12,
-      "diff_a95": 0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": 0.02,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -8907,9 +8907,9 @@
       "best_a95": 1.59,
       "best_a98": null,
       "best_diesel": 1.99,
-      "diff_a95": -0.03,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.07,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 14:23",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9115,7 +9115,7 @@
       "best_diesel": 2.009,
       "diff_a95": 0,
       "diff_a98": 0,
-      "diff_diesel": -0.04,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9139,9 +9139,9 @@
       "best_a95": 1.529,
       "best_a98": null,
       "best_diesel": 1.899,
-      "diff_a95": -0.035,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.135,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9159,7 +9159,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/qfFyil4vfDmy7tMN9rvRlWvdThP3MtFe5yCgb0r3.jpg",
-      "diff_lpg": -0.085,
+      "diff_lpg": 0.0,
       "best_lpg": 0.899
     },
     {
@@ -9168,9 +9168,9 @@
       "best_a95": 1.629,
       "best_a98": null,
       "best_diesel": 2.049,
-      "diff_a95": -0.04,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.06,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9188,7 +9188,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/lrpgcz6q6Ol94DwnKOlstIe1xi9QQ9BmNGlRNNh3.jpg",
-      "diff_lpg": -0.05,
+      "diff_lpg": 0.0,
       "best_lpg": 0.99
     },
     {
@@ -9197,9 +9197,9 @@
       "best_a95": 1.75,
       "best_a98": null,
       "best_diesel": 2.15,
-      "diff_a95": -0.12,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.1,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9216,7 +9216,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": 0.03,
+      "diff_lpg": 0.0,
       "best_lpg": 1.12
     },
     {
@@ -9225,9 +9225,9 @@
       "best_a95": 1.734,
       "best_a98": null,
       "best_diesel": 2.124,
-      "diff_a95": 0.09,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": 0.02,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9245,7 +9245,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/vbDVDgbsJFArN3w1oSOf5rW9I5jncJXYy7puXU1p.png",
-      "diff_lpg": 0.01,
+      "diff_lpg": 0.0,
       "best_lpg": 1.064
     },
     {
@@ -9254,9 +9254,9 @@
       "best_a95": 1.64,
       "best_a98": null,
       "best_diesel": 2.01,
-      "diff_a95": 0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.07,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9273,7 +9273,7 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_lpg": -0.02,
+      "diff_lpg": 0.0,
       "best_lpg": 0.99
     },
     {
@@ -9282,9 +9282,9 @@
       "best_a95": 1.63,
       "best_a98": null,
       "best_diesel": 2.03,
-      "diff_a95": 0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.04,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 11:03",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9308,9 +9308,9 @@
       "best_a95": 1.74,
       "best_a98": null,
       "best_diesel": 2.15,
-      "diff_a95": -0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.03,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9336,7 +9336,7 @@
       "best_a95": 1.74,
       "best_a98": null,
       "best_diesel": 2.2,
-      "diff_a95": -0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
@@ -9363,9 +9363,9 @@
       "best_a95": 1.579,
       "best_a98": null,
       "best_diesel": 1.949,
-      "diff_a95": -0.02,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.14,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9394,7 +9394,7 @@
         }
       ],
       "logo_url": "https://api-degalukainos.ena.lt/storage/companies/nP6ZiokHj4NhT7n62qZHcQDJExzpZUSlyp4c63ka.jpg",
-      "diff_lpg": -0.07,
+      "diff_lpg": 0.0,
       "best_lpg": 0.969
     },
     {
@@ -9406,7 +9406,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -9417,7 +9417,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -9432,9 +9432,9 @@
       "best_a95": 1.58,
       "best_a98": null,
       "best_diesel": 1.98,
-      "diff_a95": -0.07,
+      "diff_a95": 0.0,
       "diff_a98": 0,
-      "diff_diesel": -0.13,
+      "diff_diesel": 0.0,
       "price_time": "2026-12-16 10:00",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
@@ -9467,7 +9467,7 @@
       "diff_a98": 0,
       "diff_diesel": 0.0,
       "diff_lpg": 0.0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -9478,7 +9478,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -9489,7 +9489,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -9500,7 +9500,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -9518,7 +9518,7 @@
       "diff_a98": 0,
       "diff_diesel": 0,
       "diff_lpg": 0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -9529,7 +9529,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -9547,7 +9547,7 @@
       "diff_a98": 0,
       "diff_diesel": 0,
       "diff_lpg": 0,
-      "price_time": "2026-12-16 12:29",
+      "price_time": "2026-12-16 13:09",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -9558,7 +9558,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-16 12:29",
+          "time": "2026-12-16 13:09",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
