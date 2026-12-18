@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-17 15:51",
+  "last_updated": "2026-12-18 05:53",
   "summary_petrol": "Mažiausia A95 benzino kaina šiuo metu yra 1,529 Eur/l, kurią siūlo „Stateta“. Kitos pigiausios alternatyvos yra „Bonsa“ ir „Emsi“ su 1,539 Eur/l kaina.",
-  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,929 iki 2,219 Eur/l, o pigiausi variantai yra „Baltic Petroleum“ ir „Naftrus“ (1,929 Eur/l). Bendra situacija rodo, kad dyzelinas vis dar yra žymiai brangesnis už benziną.",
+  "summary_diesel": "Dyzelino kainos svyruoja nuo 1,929 iki 2,219 Eur/l, o mažiausią kainą (1,929 Eur/l) siūlo „Baltic Petroleum“ ir „Naftrus“. Bendra situacija rodo, kad dyzelinas yra gerokai brangesnis už benziną, o kainų skirtumai tarp stotelių yra dideli.",
   "networks": [
     {
       "id": "viada",
@@ -4194,10 +4194,10 @@
           "source_url": "https://www.ena.lt"
         }
       ],
-      "diff_a95": 0.1,
+      "diff_a95": 0.0,
       "diff_diesel": 0.0,
       "logo_url": "https://api-degalukainos.ena.lt/storage/gas_stations/SM9Izp6p56oDV4qb7BBscYK4z43g9HKIWyKhc3sP.png",
-      "diff_lpg": 0.01,
+      "diff_lpg": 0.0,
       "best_lpg": 0.9
     },
     {
@@ -4294,7 +4294,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-17 15:51",
+      "price_time": "2026-12-18 05:53",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -4305,7 +4305,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -4834,7 +4834,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-17 15:51",
+      "price_time": "2026-12-18 05:53",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -4845,7 +4845,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -7493,7 +7493,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-17 15:51",
+      "price_time": "2026-12-18 05:53",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -7504,7 +7504,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -7954,7 +7954,7 @@
       "diff_a95": 0,
       "diff_a98": 0,
       "diff_diesel": 0,
-      "price_time": "2026-12-17 15:51",
+      "price_time": "2026-12-18 05:53",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -7965,7 +7965,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -7976,7 +7976,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -9406,7 +9406,7 @@
       "diff_a95": 0.0,
       "diff_a98": 0,
       "diff_diesel": 0.0,
-      "price_time": "2026-12-17 15:51",
+      "price_time": "2026-12-18 05:53",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -9417,7 +9417,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -9467,7 +9467,7 @@
       "diff_a98": 0,
       "diff_diesel": 0.0,
       "diff_lpg": 0.0,
-      "price_time": "2026-12-17 15:51",
+      "price_time": "2026-12-18 05:53",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -9478,7 +9478,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -9489,7 +9489,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         },
@@ -9500,7 +9500,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -9518,7 +9518,7 @@
       "diff_a98": 0,
       "diff_diesel": 0,
       "diff_lpg": 0,
-      "price_time": "2026-12-17 15:51",
+      "price_time": "2026-12-18 05:53",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -9529,7 +9529,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
@@ -9547,7 +9547,7 @@
       "diff_a98": 0,
       "diff_diesel": 0,
       "diff_lpg": 0,
-      "price_time": "2026-12-17 15:51",
+      "price_time": "2026-12-18 05:53",
       "source_name": "Lietuvos energetikos agentūra (ena.lt)",
       "source_url": "https://www.ena.lt",
       "stations": [
@@ -9558,7 +9558,7 @@
           "a98": null,
           "diesel": null,
           "lpg": null,
-          "time": "2026-12-17 15:51",
+          "time": "2026-12-18 05:53",
           "source": "Lietuvos energetikos agentūra (ena.lt)",
           "source_url": "https://www.ena.lt"
         }
